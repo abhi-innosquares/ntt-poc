@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__zaimler__agent_chat",
+      "mcp__zaimler__set_workspace",
+      "mcp__zaimler-coverage__agent_chat",
+      "mcp__zaimler-medical__agent_chat",
+      "mcp__zaimler-rx__agent_chat"
+    ]
+  }
+}

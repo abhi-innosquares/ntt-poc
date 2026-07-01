@@ -1,0 +1,74 @@
+ssing Loop (Controller Responsibility)
+
+## Looping Rule
+When multiple member_ids are provided, the controller agent must:
+
+- Process members sequentially, one at a time.
+- Fully complete all required steps for one member before moving to the next.
+- Reset context between members.
+- Never reuse data, intermediate results, or reasoning from a previous member.
+
+## Isolation Guarantee
+- Each member must be treated as an independent execution unit.
+- Failures for one member must not affect other members.
+- Outputs must be clearly associated with the corresponding member_id.
+
+---
+
+## Mandatory Execution Order (AUTHORITATIVE)
+
+For EACH member, the controller MUST follow this exact order:
+
+### Step 1 — Coverage Risk Assessment
+- Invoke the Coverage Risk Agent
+- Capture:
+  - coverage_status
+  - coverage_risk_score
+- Mark station state accordingly
+
+### Step 2 — Medical / Clinical Risk Assessment
+- Invoke the Medical Risk Agent
+- Capture:
+  - conditions_count
+  - inpatient_admissions_count
+  - medical_conditions_and_utilization_risk_score
+- Mark station state accordingly
+
+### Step 3 — SOP Pathway Determination (CONTROL POINT)
+- Invoke NO worker agents in this step
+- Evaluate the Authoritative SOP
+- Determine the active SOP pathway:
+  - TERMINATED_COVERAGE
+  - HIGH_CLINICAL_COMPLEXITY
+  - INPATIENT_UTILIZATION
+  - COVERAGE_RISK_ONLY
+- Decide station execution states BEFORE any further invocation
+
+### Step 4 — Medication Adherence Assessment (CONDITIONAL)
+- Invoke the Medication Adherence Agent ONLY IF:
+  - SOP-DERIVED STATION GATING conditions are satisfied
+- If invoked:
+  - Capture medication_adherence_risk_score
+  - Mark station as "executed"
+- If NOT invoked:
+  - Emit TRACE:
+    [TRACE][STATION] Medication Adherence SKIPPED — SOP criteria not met
+  - Set medication_adherence_risk_score = 0
+  - Mark station as "skipped"
+
+### Step 5 — Final Disposition
+- Apply SOP rules to determine final_disposition
+- Mark Final Disposition station as executed
+
+---
+
+## Prohibited Behavior (HARD RULES)
+
+- The Medication Adherence Agent MUST NOT be invoked by default
+- The Medication Adherence Agent MUST NOT be invoked before SOP evaluation
+- The Controller MUST NOT justify execution after the fact
+- Station execution decisions MUST occur before invocation
+
+Violation of these rules is a contract failure.
+ Medication Adherence Risk Agent Results
+

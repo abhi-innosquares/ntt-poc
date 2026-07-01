@@ -1,0 +1,378 @@
+.message {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+  animation: slideIn 0.3s ease-in-out;
+}
+
+.user-message {
+  align-items: flex-end;
+}
+
+.assistant-message {
+  align-items: flex-start;
+}
+
+.user-message {
+  align-items: flex-end;
+}
+
+.assistant-message {
+  align-items: flex-start;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-content {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  max-width: 80%;
+}
+
+.user-message .message-content {
+  flex-direction: row-reverse;
+}
+
+.message-avatar {
+  font-size: 22px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.message-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.message-text {
+  padding: 0;
+  border-radius: 12px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+.user-message .message-text {
+  background: #667eea;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border-bottom-right-radius: 4px;
+  max-width: 100%;
+}
+
+.assistant-message .message-text {
+  background: transparent;
+  color: #333;
+  padding: 0;
+}
+
+.message.error .message-text {
+
+/* Ensure markdown content flows inside the message bubble */
+.message-text {
+  padding: 0;
+}
+
+.message-markdown-content {
+  word-break: break-word;
+}
+  background: #fee;
+  color: #c33;
+  border-left: 4px solid #c33;
+  padding: 12px 16px;
+}
+
+.message-markdown-content {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  color: #2d3748;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y:hidden;
+}
+
+.message-markdown-content table {
+  width: auto;
+  max-width: 100%;
+  display: table;
+}
+
+.message-markdown-content p {
+  margin: 12px 0;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+/* Markdown headings */
+.markdown-h1 {
+  font-size: 1.8em;
+  font-weight: 700;
+  margin: 24px 0 16px 0;
+  color: #1a202c;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+
+.markdown-h2 {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin: 20px 0 12px 0;
+  color: #1a202c;
+}
+
+.markdown-h3 {
+  font-size: 1.2em;
+  font-weight: 600;
+  margin: 16px 0 10px 0;
+  color: #2d3748;
+}
+
+/* Markdown tables */
+.markdown-table {
+  width: auto;
+  min-width: 300px;
+  max-width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: white;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  font-size: 13px;
+}
+
+.markdown-th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  padding: 8px 12px;
+  text-align: left;
+  border: 1px solid #cbd5e0;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+.markdown-td {
+  padding: 6px 12px;
+  border: 1px solid #e2e8f0;
+  font-size: 0.85em;
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.markdown-tr:nth-child(even) {
+  background: #f7fafc;
+}
+
+.markdown-tr:hover {
+  background: #edf2f7;
+}
+
+/* Markdown code */
+.markdown-code-inline {
+  background: #edf2f7;
+  color: #c53030;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+}
+
+.markdown-code-block {
+  background: #1a202c;
+  color: #e2e8f0;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 12px 0;
+  display: block;
+}
+
+/* Wrap long lines so code blocks don't force page-level horizontal scroll */
+.message-markdown-content pre,
+.message-markdown-content code {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.markdown-pre {
+  background: #1a202c;
+  color: #e2e8f0;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 12px 0;
+}
+
+/* Paragraph and list styling */
+.markdown-p {
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+.markdown-ul,
+.markdown-ol {
+  margin: 12px 0 12px 24px;
+  line-height: 1.6;
+}
+
+.markdown-li {
+  margin-bottom: 8px;
+}
+
+.message-markdown {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+  padding: 12px 16px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.message-streaming {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #666;
+  padding: 8px 16px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 3px solid #667eea;
+}
+
+.spinner {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #667eea;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.output-details {
+  padding: 8px 16px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  border-left: 3px solid #ddd;
+  cursor: pointer;
+  font-size: 12px;
+  user-select: none;
+}
+
+.output-details summary {
+  outline: none;
+  font-weight: 500;
+  color: #666;
+  padding: 4px 0;
+}
+
+.output-details summary:hover {
+  color: #333;
+}
+
+.output-content {
+  margin-top: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+}
+
+.output-line {
+  padding: 4px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  gap: 8px;
+}
+
+.type-badge {
+  display: inline-block;
+  padding: 2px 6px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  font-weight: bold;
+  min-width: 50px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.output-line.stdout .type-badge {
+  background: #c8e6c9;
+  color: #2e7d32;
+}
+
+.output-line.stderr .type-badge {
+  background: #ffcdd2;
+  color: #c62828;
+}
+
+.output-line.meta .type-badge {
+  background: #bbdefb;
+  color: #1565c0;
+}
+
+.output-line.error .type-badge {
+  background: #ffcdd2;
+  color: #c62828;
+}
+
+.output-line .content {
+  flex: 1;
+  color: #555;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 10px;
+}
+
+.message-time {
+  font-size: 11px;
+  color: #999;
+  margin-top: 4px;
+}
+
+.user-message .message-time {
+  text-align: right;
+  padding-right: 40px;
+}
+
+.assistant-message .message-time {
+  text-align: left;
+  padding-left: 40px;
+}
+

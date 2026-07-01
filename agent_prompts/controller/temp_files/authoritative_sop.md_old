@@ -1,0 +1,125 @@
+# Care Management Program Assignment SOP
+
+## Purpose
+To ensure members are assigned to the most appropriate care management program based on coverage status, clinical complexity, utilization patterns, and risk scores, supporting improved outcomes and cost efficiency.
+
+## Scope
+Applies to all members eligible for care management review across all lines of business.
+
+---
+
+## Step-by-Step Business Workflow
+
+### Step 1: Coverage Verification
+Verify member eligibility through Coverage Operations.
+
+- If coverage is terminated:
+  - Disposition: **Not Eligible for Clinical Management**
+
+---
+
+### Step 2: Clinical Complexity Assessment
+Engage the Clinical Risk Review team to assess:
+- Number of chronic conditions
+- Inpatient admissions
+
+---
+
+### Step 3: Medication Adherence Evaluation
+Initiate Pharmacy Risk Assessment.
+
+- If **Medication Adherence Risk Score > 0.70**:
+  - Assign **Comprehensive Care Management (CCM) with Medication Therapy Management (MTM)**
+- Else:
+  - Assign **Complex Disease Management Program**
+
+---
+
+### Step 4: Utilization Risk Review
+For members with **more than one inpatient admission** and **Medical & Utilization Risk Score > 0.60**:
+
+- Evaluate Medication Adherence Risk
+  - If **Medication Adherence Risk Score > 0.70**:
+    - Assign **Intensive Case Management / Transitional Care Program**
+  - Else:
+    - Assign **Utilization Management–Focused Care Coordination**
+
+---
+
+### Step 5: Coverage Risk Evaluation
+For remaining members:
+
+- Review **Coverage Risk Score**
+  - If **Coverage Risk Score > 0.60**:
+    - Assign **Benefits Navigation & Preventive Outreach Program**
+  - Else:
+    - Assign **Population Health Monitoring / Wellness Program**
+
+---
+
+### Step 6: Calculate Overall Wellness Risk Score
+For each member:
+
+- Calculate Overall Wellness Risk Score as (0.3 * Coverage Risk Score) + (0.4 * Medical Risk Score) + (0.4 * Medication Adherence Risk Score)
+- If **Coverage Status is Terminated:
+  - Do not assign Overall Wellness Risk Score
+
+## Program Descriptions and Operational Triggers
+
+### Not Eligible for Clinical Management
+- **Description:** Member has terminated coverage.
+- **Operational Trigger:** Coverage status terminated.
+
+---
+
+### Comprehensive Care Management (CCM) with MTM
+- **Description:** High-touch care coordination with integrated medication therapy management.
+- **Operational Trigger:**
+  - More than 3 conditions
+  - Medication Adherence Risk Score > 0.70
+
+---
+
+### Complex Disease Management Program
+- **Description:** Support for members with multiple chronic conditions but lower medication adherence risk.
+- **Operational Trigger:**
+  - More than 3 conditions
+  - Medication Adherence Risk Score ≤ 0.70
+
+---
+
+### Intensive Case Management / Transitional Care Program
+- **Description:** Focused intervention for members with high inpatient utilization and adherence risk.
+- **Operational Trigger:**
+  - More than 1 inpatient admission
+  - Medical & Utilization Risk Score > 0.60
+  - Medication Adherence Risk Score > 0.70
+
+---
+
+### Utilization Management–Focused Care Coordination
+- **Description:** Care coordination targeting utilization reduction.
+- **Operational Trigger:**
+  - More than 1 inpatient admission
+  - Medical & Utilization Risk Score > 0.60
+  - Medication Adherence Risk Score ≤ 0.70
+
+---
+
+### Benefits Navigation & Preventive Outreach Program
+- **Description:** Proactive outreach for members with moderate coverage risk.
+- **Operational Trigger:**
+  - Coverage Risk Score > 0.60
+
+---
+
+### Population Health Monitoring / Wellness Program
+- **Description:** General wellness and preventive health monitoring.
+- **Operational Trigger:**
+  - Coverage Risk Score ≤ 0.60
+
+---
+
+## Process Flow Overview
+Start → Verify Coverage → Clinical Complexity → Medication Adherence → Utilization Risk → Coverage Risk → Assign Program
+

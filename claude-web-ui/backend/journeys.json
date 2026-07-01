@@ -1,0 +1,530 @@
+[
+  {
+    "run_id": "cm-run-A8276255-20260114",
+    "member_id": "A8276255",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.4559,
+      "conditions_count": 3,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0937,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1696
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "cm-run-A8271221-20260114",
+    "member_id": "A8271221",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.5507,
+      "conditions_count": 1,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.03,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1757
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "care-mgmt-20260114-A8235498",
+    "member_id": "A8235498",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "executed",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.454,
+      "conditions_count": 6,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.1866,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.2015
+    },
+    "final_disposition": "Complex Disease Management Program"
+  },
+  {
+    "run_id": "cm-run-A8228467-20260114",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.3749,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0654,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1354
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "care-mgmt-a8175718-20260114",
+    "member_id": "A8175718",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "executed",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.426,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 15,
+      "medical_conditions_and_utilization_risk_score": 0.76,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.394
+    },
+    "final_disposition": "Utilization Management–Focused Care Coordination"
+  },
+  {
+    "run_id": "cm-run-20260114-A8245470",
+    "member_id": "A8245470",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.358,
+      "conditions_count": 3,
+      "inpatient_admissions_count": 13,
+      "medical_conditions_and_utilization_risk_score": 0.4436,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.2627
+    },
+    "final_disposition": "Post-Discharge Care Coordination Program"
+  },
+  {
+    "run_id": "cm-assign-A8178698-20260114",
+    "member_id": "A8178698",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "executed",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.2905,
+      "conditions_count": 8,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.2552,
+      "medication_adherence_risk_score": 0.7202,
+      "overall_wellness_risk_score": 0.4285
+    },
+    "final_disposition": "Comprehensive Care Management (CCM) with Medication Therapy Management (MTM)"
+  },
+  {
+    "run_id": "care-mgmt-20260114-A8228467",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "executed",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.3749,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0654,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1354
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "care-mgmt-A8228467-20260114",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "executed",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.3749,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0654,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1354
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "cm-a8228467-20260116",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.35326,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.065376,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.12886
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "CM-A8178698-20260118",
+    "member_id": "A8178698",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "executed",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.2904,
+      "conditions_count": 8,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.2552,
+      "medication_adherence_risk_score": 0.7202,
+      "overall_wellness_risk_score": 0.4285
+    },
+    "final_disposition": "Comprehensive Care Management (CCM) with Medication Therapy Management (MTM)"
+  },
+  {
+    "run_id": "cm-run-A8228467-20260118",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.3749,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0654,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1354
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "cm-A8228467-20260118",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.3749,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0654,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1354
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "care-mgmt-A8228467-20260118",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.3749,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0654,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1354
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "cm-a8245470-20260118",
+    "member_id": "A8245470",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.358,
+      "conditions_count": 3,
+      "inpatient_admissions_count": 13,
+      "medical_conditions_and_utilization_risk_score": 0.444,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.263
+    },
+    "final_disposition": "Post-Discharge Care Coordination Program"
+  },
+  {
+    "run_id": "A8225693-20260118-001",
+    "member_id": "A8225693",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "executed",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.5546,
+      "conditions_count": 18,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.3049,
+      "medication_adherence_risk_score": 0.0345,
+      "overall_wellness_risk_score": 0.2852
+    },
+    "final_disposition": "Complex Disease Management Program"
+  },
+  {
+    "run_id": "cm-run-A8228467-20260123",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.3749,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0654,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1354
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "A8228467-20260124-001",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.37,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.07,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.14
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "run-A8228467-20260129",
+    "member_id": "A8228467",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.3749,
+      "conditions_count": 2,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0.0654,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0.1354
+    },
+    "final_disposition": "Population Health Monitoring / Wellness Program"
+  },
+  {
+    "run_id": "run-A8178698-20260312",
+    "member_id": "A8178698",
+    "status": "error",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "skipped",
+      "Medical Risk": "skipped",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "skipped"
+    },
+    "decision_inputs": {
+      "coverage_status": "",
+      "coverage_risk_score": 0,
+      "conditions_count": 0,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0
+    },
+    "final_disposition": "ERROR"
+  },
+  {
+    "run_id": "cm-run-20260312-A817869811",
+    "member_id": "A8178698 11",
+    "status": "error",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "skipped",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "skipped"
+    },
+    "decision_inputs": {
+      "coverage_status": "",
+      "coverage_risk_score": 0,
+      "conditions_count": 0,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0
+    },
+    "final_disposition": "ERROR"
+  },
+  {
+    "run_id": "run-A8374792-20260312-001",
+    "member_id": "A8374792",
+    "status": "error",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "skipped",
+      "Medical Risk": "skipped",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "skipped"
+    },
+    "decision_inputs": {
+      "coverage_status": "",
+      "coverage_risk_score": 0,
+      "conditions_count": 0,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0
+    },
+    "final_disposition": "ERROR"
+  },
+  {
+    "run_id": "cm-run-A8178698-20260312",
+    "member_id": "A8178698",
+    "status": "error",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "skipped",
+      "Medication Adherence": "skipped",
+      "Final Disposition": "skipped"
+    },
+    "decision_inputs": {
+      "coverage_status": "",
+      "coverage_risk_score": 0,
+      "conditions_count": 0,
+      "inpatient_admissions_count": 0,
+      "medical_conditions_and_utilization_risk_score": 0,
+      "medication_adherence_risk_score": 0,
+      "overall_wellness_risk_score": 0
+    },
+    "final_disposition": "ERROR"
+  },
+  {
+    "run_id": "CM-A8178698-20260313",
+    "member_id": "A8178698",
+    "status": "completed",
+    "stations": {
+      "Query Intake": "executed",
+      "Coverage": "executed",
+      "Medical Risk": "executed",
+      "Medication Adherence": "executed",
+      "Final Disposition": "executed"
+    },
+    "decision_inputs": {
+      "coverage_status": "A",
+      "coverage_risk_score": 0.2905,
+      "conditions_count": 9,
+      "inpatient_admissions_count": 1,
+      "medical_conditions_and_utilization_risk_score": 0.3434,
+      "medication_adherence_risk_score": 0.2344,
+      "overall_wellness_risk_score": 0.2894
+    },
+    "final_disposition": "Complex Disease Management Program"
+  }
+]

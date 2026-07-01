@@ -1,0 +1,50 @@
+{
+  "metrics": {
+    "Customer Fraud Context Profile": {
+      "description": "Returns the customer profile with all claims filed, claim types, policies held, and driver history for fraud context assessment. Use this when asked about a customer's overall risk profile, claim history, or identity context for fraud investigation.",
+      "abbreviation": "CFCP",
+      "sql_formula": "MATCH (c:`Customer`) WHERE c.name = $param1 OPTIONAL MATCH (p:`Policy`)-[:policyOf]->(c) OPTIONAL MATCH (cl:`Claim`)-[:claimFiledBy]->(c) OPTIONAL MATCH (d:`Driver`)-[:driverProfile]->(c) OPTIONAL MATCH (dh:`DriverHistory`)-[:historyOf]->(d) RETURN c.name AS customerName, c.identifier AS customerId, c.dateOfBirth AS dob, c.createdAt AS customerSince, COLLECT(DISTINCT cl.claimNumber) AS claimNumbers, COLLECT(DISTINCT cl.type) AS claimTypes, COLLECT(DISTINCT p.number) AS policyNumbers, COLLECT(DISTINCT p.type) AS policyTypes, COLLECT(DISTINCT dh.incidentType) AS driverIncidentTypes, COLLECT(DISTINCT dh.severity) AS driverSeverities, COLLECT(DISTINCT dh.description) AS driverIncidentDescriptions",
+      "cypher_formula": null,
+      "optional_filters": [
+        "Filter by customer name (param1) in LastName, FirstName format"
+      ]
+    },
+    "Customer Claim Event Timeline": {
+      "description": "Returns all claims filed by a customer with their full event history including status transitions, timestamps, and adjuster notes. Use this to reconstruct claim timelines, detect unusual event sequences, or identify SIU involvement for fraud analysis.",
+      "abbreviation": "CCET",
+      "sql_formula": "MATCH (c:`Customer`)<-[:claimFiledBy]-(cl:`Claim`) WHERE c.name = $param1 OPTIONAL MATCH (cl)<-[:eventOf]-(ce:`ClaimEvent`) RETURN c.name AS customerName, c.identifier AS customerId, cl.claimNumber AS claimNumber, cl.type AS claimType, cl.dateOfLoss AS dateOfLoss, cl.reportDate AS reportDate, cl.status AS claimStatus, cl.description AS claimDescription, ce.status AS eventStatus, ce.previousStatus AS previousStatus, ce.changedAt AS changedAt, ce.notes AS eventNotes ORDER BY cl.claimNumber, ce.changedAt",
+      "cypher_formula": null,
+      "optional_filters": [
+        "Filter by customer name (param1) in LastName, FirstName format"
+      ]
+    },
+    "Customer Claim Payment Analysis": {
+      "description": "Returns all claims filed by a customer with their payment records including amounts, types, methods, and reasons. Use this to detect financial anomalies such as unusually large payouts, advance payment patterns, negative payments, or payout concentration for fraud analysis.",
+      "abbreviation": "CCPA",
+      "sql_formula": "MATCH (c:`Customer`)<-[:claimFiledBy]-(cl:`Claim`) WHERE c.name = $param1 OPTIONAL MATCH (cl)<-[:paymentOf]-(cp:`ClaimPayment`) RETURN c.name AS customerName, c.identifier AS customerId, cl.claimNumber AS claimNumber, cl.type AS claimType, cl.status AS claimStatus, cp.amount AS paymentAmount, cp.type AS paymentType, cp.status AS paymentStatus, cp.issueDate AS issueDate, cp.method AS paymentMethod, cp.reason AS paymentReason ORDER BY cl.claimNumber, cp.issueDate",
+      "cypher_formula": null,
+      "optional_filters": [
+        "Filter by customer name (param1) in LastName, FirstName format"
+      ]
+    },
+    "Customer Claim Evidence Review": {
+      "description": "Returns all claims filed by a customer with their supporting documents including document type, verification status, upload date, and uploader identity. Use this to assess evidence completeness, detect unverified documents, or evaluate self-upload ratios for fraud analysis.",
+      "abbreviation": "CCER",
+      "sql_formula": "MATCH (c:`Customer`)<-[:claimFiledBy]-(cl:`Claim`) WHERE c.name = $param1 OPTIONAL MATCH (cl)<-[:documentOf]-(cd:`ClaimDocument`) RETURN c.name AS customerName, c.identifier AS customerId, cl.claimNumber AS claimNumber, cl.type AS claimType, cd.documentName AS documentName, cd.type AS documentType, cd.verified AS verified, cd.uploadDate AS uploadDate, cd.uploadedBy AS uploadedBy ORDER BY cl.claimNumber, cd.uploadDate",
+      "cypher_formula": null,
+      "optional_filters": [
+        "Filter by customer name (param1) in LastName, FirstName format"
+      ]
+    },
+    "Customer Interaction and Communication History": {
+      "description": "Returns all interactions and communications for a customer including channel, sentiment, direction, and message content. Use this to detect behavioral patterns such as high contact volume, negative sentiment trends, or unusual communication behavior for fraud analysis.",
+      "abbreviation": "CICH",
+      "sql_formula": "MATCH (c:`Customer`)<-[:interactionCustomer]-(i:`Interaction`) WHERE c.name = $param1 OPTIONAL MATCH (i)<-[:communicationOf]-(comm:`Communication`) RETURN c.name AS customerName, c.identifier AS customerId, i.type AS interactionType, i.channel AS channel, i.sentiment AS sentiment, i.direction AS direction, i.initiatedAt AS initiatedAt, comm.content AS communicationContent, comm.type AS commType ORDER BY i.initiatedAt",
+      "cypher_formula": null,
+      "optional_filters": [
+        "Filter by customer name (param1) in LastName, FirstName format"
+      ]
+    }
+  }
+}
+
